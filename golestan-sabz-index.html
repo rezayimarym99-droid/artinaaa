@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>گلستان سبز</title>
+<style>
+body {
+    background-color: #f1f8e9;
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+header {
+    background-color: #386641;
+    color: white;
+    padding: 25px;
+}
+nav {
+    background-color: #a7c957;
+    padding: 15px;
+}
+nav a {
+    color: #173b20;
+    text-decoration: none;
+    margin: 15px;
+}
+main { padding: 20px; }
+.card {
+    background-color: white;
+    display: inline-block;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 12px;
+    width: 180px;
+}
+.card .picture { font-size: 64px; }
+button {
+    background-color: #386641;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+}
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+td, th {
+    border: 1px solid #386641;
+    padding: 12px;
+}
+footer {
+    background-color: #386641;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🌿 گلستان سبز</h1>
+    <h2>زیبایی طبیعت در خانه شما</h2>
+    <input type="text" placeholder="نام گل را جستجو کنید">
+    <button>جستجو</button>
+</header>
+
+<nav>
+    <a href="#home">صفحه اصلی</a>
+    <a href="#flowers">گل ها</a>
+    <a href="#prices">قیمت ها</a>
+    <a href="#contact">تماس با ما</a>
+</nav>
+
+<main id="home">
+    <h2>به فروشگاه گلستان سبز خوش آمدید</h2>
+    <p>اینجا می توانید گل های زیبا و گیاهان آپارتمانی را پیدا کنید.</p>
+
+    <section id="flowers">
+        <h2>محصولات ما</h2>
+
+        <div class="card">
+            <div class="picture">🌹</div>
+            <h3>گل رز</h3>
+            <p>گلی زیبا و خوشبو</p>
+            <button>خرید محصول</button>
+        </div>
+
+        <div class="card">
+            <div class="picture">🪴</div>
+            <h3>گیاه آپارتمانی</h3>
+            <p>مناسب برای خانه</p>
+            <button>خرید محصول</button>
+        </div>
+
+        <div class="card">
+            <div class="picture">🌵</div>
+            <h3>کاکتوس</h3>
+            <p>گیاهی مقاوم و زیبا</p>
+            <button>خرید محصول</button>
+        </div>
+    </section>
+
+    <section id="prices">
+        <h2>جدول قیمت محصولات</h2>
+        <table>
+            <tr>
+                <th>نام محصول</th>
+                <th>قیمت</th>
+            </tr>
+            <tr>
+                <td>گل رز</td>
+                <td>۱۵۰ هزار تومان</td>
+            </tr>
+            <tr>
+                <td>گیاه آپارتمانی</td>
+                <td>۲۵۰ هزار تومان</td>
+            </tr>
+            <tr>
+                <td>کاکتوس</td>
+                <td>۱۰۰ هزار تومان</td>
+            </tr>
+        </table>
+    </section>
+</main>
+
+<footer id="contact">
+    <p>راه ارتباطی با گلستان سبز</p>
+    <p>شماره تماس: 09120000000</p>
+    <p>تمام حقوق محفوظ است.</p>
+</footer>
+
+</body>
+</html>
